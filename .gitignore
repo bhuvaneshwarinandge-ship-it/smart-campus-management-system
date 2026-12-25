@@ -1,0 +1,6 @@
+target/
+bin/
+.settings/
+.classpath
+.project
+Managementsystem/src/main/resources/credentials/
